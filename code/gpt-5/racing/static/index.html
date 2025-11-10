@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Three-Lane Racing Game</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Three-Lane Racing</h1>
+    </header>
+
+    <div class="game-area">
+      <canvas id="gameCanvas" width="480" height="720"></canvas>
+      <div id="hud">
+        <div>Speed: <span id="speedVal">0</span> m/s</div>
+        <div>Distance: <span id="distVal">0</span> m</div>
+      </div>
+      <div id="overlay" class="hidden">
+        <div id="overlayText"></div>
+        <button id="restartBtn">Restart</button>
+      </div>
+    </div>
+
+    <div class="info">
+      <div class="controls">
+        <h3>Controls</h3>
+        <ul>
+          <li>Arrow Up: Speed up</li>
+          <li>Arrow Down: Speed down</li>
+          <li>Arrow Left/Right: Change lanes</li>
+          <li>S: Stop</li>
+          <li>R: Restart after crash</li>
+        </ul>
+      </div>
+      <div class="scores">
+        <h3>Scores</h3>
+        <div class="score-form">
+          <label for="playerName">Player name:</label>
+          <input type="text" id="playerName" placeholder="Player" maxlength="32">
+        </div>
+        <button id="refreshScoresBtn">Refresh Scores</button>
+        <ul id="scoresList"></ul>
+      </div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>

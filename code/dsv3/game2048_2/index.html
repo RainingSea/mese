@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>2048 Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>2048</h1>
+        <div class="score-container">
+            <div class="score">Score: <span id="score">0</span></div>
+            <button id="save-btn">Save Game</button>
+            <button id="load-btn">Load Game</button>
+            <button id="new-game-btn">New Game</button>
+        </div>
+        <div class="game-board" id="board"></div>
+        <div id="game-over" class="hidden">
+            <p>Game Over!</p>
+            <button id="restart-btn">Play Again</button>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>

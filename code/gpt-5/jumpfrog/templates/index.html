@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Jumping Frog</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="{{ url_for('static', filename='style.css') }}" rel="stylesheet">
+</head>
+<body>
+  <div id="game-container">
+    <canvas id="game" width="960" height="540"></canvas>
+
+    <div id="hud">
+      <div class="stat">
+        Score: <span id="score">0</span>
+      </div>
+      <div class="stat">
+        Time: <span id="time">0.0s</span>
+      </div>
+      <div class="stat">
+        Best Score: <span id="bestScore">0</span>
+      </div>
+      <div class="stat">
+        Best Time: <span id="bestTime">0.0s</span>
+      </div>
+    </div>
+
+    <div id="overlay" class="overlay visible">
+      <div class="panel">
+        <h1>Jumping Frog</h1>
+        <p class="desc">
+          Control the frog to jump between moving platforms. Avoid falling into the water!
+        </p>
+
+        <div class="controls">
+          <ul>
+            <li>Move: A / D or Left / Right</li>
+            <li>Jump: Hold Space to charge, release to jump</li>
+            <li>Restart: R</li>
+          </ul>
+        </div>
+
+        <button id="startBtn" class="btn">Press Space or Click to Start</button>
+      </div>
+    </div>
+
+    <div id="gameover" class="overlay">
+      <div class="panel">
+        <h1>Game Over</h1>
+        <p class="desc">
+          Final Score: <span id="finalScore">0</span><br>
+          Time Survived: <span id="finalTime">0.0s</span>
+        </p>
+        <button id="restartBtn" class="btn">Restart (R)</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='game.js') }}"></script>
+</body>
+</html>

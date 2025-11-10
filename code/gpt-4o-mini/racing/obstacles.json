@@ -1,0 +1,6 @@
+{
+    "obstacles": [
+        {"type": "slow", "position": 2},
+        {"type": "endGame", "position": 1}
+    ]
+}
